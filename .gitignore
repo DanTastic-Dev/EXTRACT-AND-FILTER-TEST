@@ -1,0 +1,28 @@
+# Ignore compiled files
+bin/
+*.class
+
+# Ignore IDE files
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+*.iml
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore history
+.history/
